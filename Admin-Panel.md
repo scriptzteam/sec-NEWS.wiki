@@ -5,3 +5,5 @@ If not password defined for this message is shown:
 `|---------------------------------------|`    
 `|        Password required              |`    
 `|---------------------------------------|`
+
+To be able access admin panel it is need to meet this -> `$_GET["x"] == PWD`
