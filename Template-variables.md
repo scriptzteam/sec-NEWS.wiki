@@ -1,4 +1,4 @@
-Used in app/includes/template.html
+Used in **app/includes/template.html**
 
 `<div class="post" id="post-$postid$">`
 
@@ -8,8 +8,8 @@ Used in app/includes/template.html
 
     `<div class="post-content">`
 
-        `$postcontent$    `
+        `$postcontent$`
 
-    `</div>    `
+    `</div>`
 
 `</div>`
