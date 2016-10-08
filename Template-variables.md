@@ -1,9 +1,9 @@
 Used in app/includes/template.html
 
-<div class="post" id="post-$postid$">
-    <h4><a href="$posturl$">$posttitle$</a></h4>
-    <span class="date">$postdate$</span>
-    <div class="post-content">
-        $postcontent$    
-    </div>    
-</div>
+`<div class="post" id="post-$postid$">`
+    `<h4><a href="$posturl$">$posttitle$</a></h4>`
+    `<span class="date">$postdate$</span>`
+    `<div class="post-content">`
+        `$postcontent$    `
+    `</div>    `
+`</div>`
