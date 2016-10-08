@@ -2,7 +2,7 @@ Used in **app/includes/template.html**
 
 `<div class="post" id="post-$postid$">`
 
-    `<h4><a href="$posturl$">$posttitle$</a></h4>
+`<h4><a href="$posturl$">$posttitle$</a></h4>
 
     <span class="date">$postdate$</span>
 
@@ -10,6 +10,6 @@ Used in **app/includes/template.html**
 
         $postcontent$
 
-    </div>`
+</div>`
 
 `</div>`
